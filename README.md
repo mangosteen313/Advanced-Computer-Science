@@ -1,2 +1,4 @@
 # Advanced-Computer-Science
-Repository for PBL
+https://wctaclubs.miraheze.org/wiki/Home
+
+Please request me with your Miraheze username for access at this moment.
